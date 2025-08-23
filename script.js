@@ -121,7 +121,7 @@ class CalculatorUI{
         const value = keyMap[key] || key; // pegamos o valor
 
         // procuramos o botão que corresponde a aquele valor
-        const button = document.querySelector(`[data-value="${value}"]`)
+        const button = document.querySelector(`button[data-value="${value}"]`)
         if(button) button.click(); // simula um click
     }
 }
